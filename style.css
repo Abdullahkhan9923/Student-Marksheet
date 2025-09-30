@@ -1,0 +1,35 @@
+.heading , .text1 , .TR-H{
+     font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: #a8a5a5 !important;
+  /* text-align: center !important; */
+
+}
+.row1{
+
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+
+    margin-top: 70px !important;
+    margin-bottom: 70px !important;
+    width: 60% !important;
+}
+
+
+
+
+
+
+
+
+@media only screen and (min-width:360px) and (max-width:700px) {
+    .container{
+        width: 100% !important;
+         margin-top: 1px !important;
+    margin-bottom: 1px !important;
+    }
+}
